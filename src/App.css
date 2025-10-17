@@ -1,0 +1,93 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a40, #3b0a45, #0f2027);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+/* Main container */
+.app-container {
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card style */
+.app-card {
+  width: 100%;
+  max-width: 1200px;
+  background: rgba(0, 0, 0, 0.65);
+  border-radius: 16px;
+  padding: 2rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+.app-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+  color: #e0e0ff;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Smooth animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* -------------------- */
+/* Form + Input Styling */
+/* -------------------- */
+input, select, textarea {
+  width: 100%;           /* Full width inside parent */
+  min-width: 250px;      /* Prevents too small inputs */
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+/* Placeholder behavior */
+::placeholder {
+  color: #aaa;
+  opacity: 0.8;
+  white-space: nowrap;      /* Prevents line break */
+  overflow: hidden;
+  text-overflow: ellipsis;  /* Adds "..." if text is too long */
+}
+
+/* Form layout (row alignment) */
+.form-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap; /* On smaller screens, inputs go neatly below */
+}
+
+.form-row input {
+  flex: 1; /* All inputs share equal space */
+}
